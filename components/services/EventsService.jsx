@@ -49,7 +49,7 @@ export default function EventsService({ detailScrollRef }) {
                   variants={textVariants}
                 >
                   <h3 className="font-evelins text-4xl md:text-5xl leading-none text-primary opacity-20 mb-4 select-none">01</h3>
-                  <h4 className="text-2xl md:text-3xl font-evelins text-white mb-6 tracking-wide">Event Planning</h4>
+                  <h4 className="text-2xl md:text-3xl font-evelins text-on-surface-variant mb-6 tracking-wide">Event Planning</h4>
                   <p className="font-sans text-xs md:text-sm text-on-surface-variant max-w-sm mb-6 md:mb-12 leading-relaxed">Architecture for experiences. We map the emotional journey of your audience from the first invitation to the final curtain call.</p>
                 </motion.div>
               </div>
@@ -61,19 +61,19 @@ export default function EventsService({ detailScrollRef }) {
                 className="md:col-span-7 flex flex-col"
               >
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Concept Development</span>
+                  <span className="font-evelins text-xl md:text-2xl transition-colors tracking-wide">Concept Development</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Structural Phase</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Venue Selection &amp; Management</span>
+                  <span className="font-evelins text-xl md:text-2xl transition-colors tracking-wide">Venue Selection &amp; Management</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Environment</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Artist &amp; Talent Coordination</span>
+                  <span className="font-evelins text-xl md:text-2xltransition-colors tracking-wide">Artist &amp; Talent Coordination</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Creative Curation</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Timeline &amp; Budget Planning</span>
+                  <span className="font-evelins text-xl md:text-2xl transition-colors tracking-wide">Timeline &amp; Budget Planning</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Precision Logistics</span>
                 </motion.div>
               </motion.div>
@@ -89,23 +89,23 @@ export default function EventsService({ detailScrollRef }) {
                 className="md:col-span-7 order-2 md:order-1 flex flex-col"
               >
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Stage Design &amp; Setup</span>
+                  <span className="font-evelins text-xl md:text-2xl    transition-colors tracking-wide">Stage Design &amp; Setup</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Scenography</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Lighting &amp; Sound Engineering</span>
+                  <span className="font-evelins text-xl md:text-2xl  transition-colors tracking-wide">Lighting &amp; Sound Engineering</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Atmospheric Tech</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Video &amp; Photography Production</span>
+                  <span className="font-evelins text-xl md:text-2xl transition-colors tracking-wide">Video &amp; Photography Production</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Legacy Capture</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Emcee Service</span>
+                  <span className="font-evelins text-xl md:text-2xl  transition-colors tracking-wide">Emcee Service</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Professional Hosting</span>
                 </motion.div>
                 <motion.div variants={textVariants} className="group border-b border-rule-white py-8 flex flex-col md:flex-row md:items-end justify-between hover:border-primary transition-colors">
-                  <span className="font-evelins text-xl md:text-2xl group-hover:text-primary transition-colors tracking-wide">Post-Production &amp; Content Delivery</span>
+                  <span className="font-evelins text-xl md:text-2xl  transition-colors tracking-wide">Post-Production &amp; Content Delivery</span>
                   <span className="font-sans text-[11px] font-semibold text-on-surface-variant mt-2 md:mt-0 tracking-widest uppercase">Final Polish</span>
                 </motion.div>
               </motion.div>
