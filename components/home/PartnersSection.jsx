@@ -26,7 +26,10 @@ export default function PartnersSection() {
     "/images/partners/client-18.png",
     "/images/partners/client-20.png",
     "/images/partners/client-22.png",
-    "/images/partners/client-23.png"
+    "/images/partners/client-23.png",
+    "/images/partners/client-24.png",
+    "/images/partners/client-25.png",
+    "/images/partners/client-26.png"
   ];
 
   return (
