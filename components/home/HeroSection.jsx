@@ -156,8 +156,8 @@ export default function HeroSection() {
           key={isMobile ? "mobile-hero-stream" : "desktop-hero-stream"}
           src={
             isMobile
-              ? "https://media.myriadarts.in/home/hero-background-video.mp4"
-              : "https://media.myriadarts.in/home/hero-background-video-desktop.mp4"
+              ? "https://media.myriadarts.in/home/main_video.mp4"
+              : "https://media.myriadarts.in/home/main_video.mp4"
           }
           poster={
             isMobile
